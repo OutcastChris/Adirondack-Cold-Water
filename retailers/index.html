@@ -119,6 +119,16 @@
       .web-guide .use a { white-space: normal; }
     }
 
+    /* ---------- Wholesale pricing table (by grade, partner-only) ---------- */
+    .wpz-list { list-style: none; margin: 16px 0 0; padding: 0; }
+    .wpz-head, .wpz-row { display: grid; grid-template-columns: 1fr 5.5rem 5.5rem; gap: 14px 24px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid rgba(32,46,63,0.14); }
+    .wpz-head { padding: 0 0 9px; }
+    .wpz-head span { font-family: var(--font-ui); font-size: 0.64rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--navy-70); text-align: right; }
+    .wpz-head span:first-child { text-align: left; }
+    .wpz-row .g { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--navy); }
+    .wpz-row .n, .wpz-row .c { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--navy); text-align: right; white-space: nowrap; }
+    .wpz-row.vape { border-top: 1px solid rgba(32,46,63,0.14); margin-top: 8px; }
+
     /* ---------- Support ---------- */
     .who-list { margin: 0; }
     .who-list > div { padding: 16px 0; border-bottom: 1px solid rgba(32,46,63,0.14); }
@@ -178,6 +188,7 @@
     <nav class="rk-index" aria-label="Partner kit sections">
       <a href="#cuts">Menu Pictures</a>
       <a href="#copy">Menu Copy</a>
+      <a href="#pricing">Pricing</a>
       <a href="#banners">Banners</a>
       <a href="#logos">Logos</a>
       <a href="#social">Social</a>
@@ -400,6 +411,25 @@
               <figcaption><span class="t-name">Story &middot; 1080 &times; 1920</span><a class="dl" href="../assets/brand/social/ACW-Social-Story-1080x1920.jpg" download>Download</a></figcaption>
             </figure></div>
           </div>
+        </div>
+
+        <!-- ---- Wholesale pricing ----
+             By GRADE, never by cut (grade is assigned per batch) -- the same
+             rule as the rest of the site. Per 1g jar; the 0.5g AIO vape is a
+             separate row. Wholesale, partner-only (this page is noindex and
+             unlinked). Consumer MSRP lives on /msrp/. Keep the COD column in
+             lockstep with the payment-terms policy below. -->
+        <div class="kit-group" id="pricing">
+          <h3 class="cond">Wholesale pricing</h3>
+          <p class="note">Per unit, <strong>by grade</strong> &mdash; grade is assigned per batch, so price from the grade on the invoice, not the cut name. Jars are 1&nbsp;g; the 0.5&nbsp;g AIO vape is listed separately. Net 30 is list price; COD is the discounted price when paid per the <a href="#policies">terms below</a>. Consumer suggested retail is at <a href="../msrp/index.html">adirondackcoldwater.com/msrp</a>.</p>
+          <ul class="wpz-list">
+            <li class="wpz-head"><span>Grade</span><span>Net 30</span><span>COD</span></li>
+            <li class="wpz-row"><span class="g">Private Reserve</span><span class="n">$40</span><span class="c">$38</span></li>
+            <li class="wpz-row"><span class="g">Tier 1</span><span class="n">$32</span><span class="c">$30</span></li>
+            <li class="wpz-row"><span class="g">Tier 2</span><span class="n">$30</span><span class="c">$28</span></li>
+            <li class="wpz-row"><span class="g">Blend</span><span class="n">$27</span><span class="c">$25</span></li>
+            <li class="wpz-row vape"><span class="g">0.5&nbsp;g AIO Vape</span><span class="n">$27</span><span class="c">$25</span></li>
+          </ul>
         </div>
 
         <!-- ---- Wholesale policies ----
